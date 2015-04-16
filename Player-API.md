@@ -1,3 +1,2 @@
-## mcrest/player/
-### GET
-Get all player with list.
+* mcrest/player/
+    *GET - Get all player with list.
